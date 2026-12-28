@@ -1,6 +1,6 @@
 # `--probe` and `--emit-repro` for `verify --mode anon-write`
 
-**Status (2026-12-28):** [PR #318](https://github.com/pgrls/pgrls/pull/318) is open for [issue #317](https://github.com/pgrls/pgrls/issues/317). CI 7/7 green, no review yet.
+**Status (2026-12-28):** [PR #318](https://github.com/pgrls/pgrls/pull/318) is open for [issue #317](https://github.com/pgrls/pgrls/issues/317). CI 7/7 green, no review yet. Text edits to post: [text-edits.md](text-edits.md).
 
 - [x] Reproduce; no duplicate upstream
 - [x] Proof records the path; probe; reproductions; tests; docs; changelog
@@ -27,7 +27,7 @@ Error: --probe is not supported with --mode anon-write yet; the mode reports the
 3. Count only an RLS refusal as a rejection. A constraint, a trigger or a missing privilege is an abstain.
 4. `--emit-repro`: a script and a test per leaking command.
 
-**Bug found on the way (main, a3ab65a), all modes:** for a policy such as `body <> ''` the row the proof names is a NUL character, which Postgres text cannot store. The probe abstains (`unterminated quoted string`) and the generated script fails. Fixed together, since a contact form has exactly this policy.
+**Bug found on the way (main, a3ab65a), all modes:** for a policy such as `body <> ''` the row the proof names is a NUL character, which Postgres text cannot store. The probe abstains (`unterminated quoted string`) and the generated script fails. Fixed together, since both flags need it.
 
 Out of scope: a restrictive policy `TO anon` is left out of the proof when the leaking policy is `TO` a group `anon` inherits, so the verdict is a `LEAK` that Postgres refuses. The probe abstains there and names the policy.
 

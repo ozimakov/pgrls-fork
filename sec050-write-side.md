@@ -1,6 +1,6 @@
 # SEC050: bucket checked in `USING` but not in `WITH CHECK`
 
-**Status (2026-12-28):** [PR #320](https://github.com/pgrls/pgrls/pull/320) is open for [issue #319](https://github.com/pgrls/pgrls/issues/319). The first CI run failed: a new test left the role `anon` behind. Fixed in [8e6f7a5](https://github.com/ozimakov/pgrls-fork/commit/8e6f7a5); CI is 7/7 green, no review yet.
+**Status (2026-12-28):** [PR #320](https://github.com/pgrls/pgrls/pull/320) is open for [issue #319](https://github.com/pgrls/pgrls/issues/319). The first CI run failed: a new test left the role `anon` behind. Fixed in [8e6f7a5](https://github.com/ozimakov/pgrls-fork/commit/8e6f7a5); no review yet. [7d12398](https://github.com/ozimakov/pgrls-fork/commit/7d12398) removes an over-report: a restrictive policy that bars the `UPDATE`. Text edits to post: [text-edits.md](text-edits.md).
 
 - [x] Reproduce on Postgres; no duplicate upstream
 - [x] Rule, tests, docs, changelog
@@ -58,13 +58,14 @@ WARNING  SEC050  storage.objects.user_files
 - A restrictive policy checks the bucket of the new row for that command and role.
 - The buckets a policy names are not known, or `WITH CHECK` uses `bucket_id` in any way, sub-selects included.
 - `WITH CHECK (true)`: left to SEC020.
+- A restrictive policy keeps every object of the bucket from the `UPDATE`: that write is not reported.
 
 The existing findings do not change. A policy still gets at most one SEC050 finding.
 
 **Tests**
 
-- 25 new test cases. 21 of them run the `INSERT` and the `UPDATE` on Postgres and compare the result with the rule. They pass on PostgreSQL 15, 16, 17 and 18, and on pglast 7.20.
+- 26 new test cases. 22 of them run the `INSERT` and the `UPDATE` on Postgres and compare the result with the rule. They pass on PostgreSQL 15, 16, 17 and 18, and on pglast 7.20.
 - One old test, which pinned the gap for `FOR ALL`, is replaced by its opposite.
-- 2,153 random policies on the four versions, compared with the writes Postgres allows: 2,095 agree, 53 are missed and 5 over-reported. Those looked at are mostly restrictive policies that name a different bucket.
-- `tests/`: 5,030 passed on PostgreSQL 16. `corpus/`, `demo/`, `ruff` and `mypy` pass.
+- 2,209 random policies on PostgreSQL 16, compared with the writes Postgres allows: 2,152 agree, 57 are missed, none is over-reported. Every miss has a restrictive policy on the table.
+- `tests/`: 5,031 passed on PostgreSQL 16. `corpus/`, `demo/`, `ruff` and `mypy` pass.
 - Not run locally: 12 tests that need Docker, and in the other files the tests that skip without it.

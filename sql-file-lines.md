@@ -1,6 +1,6 @@
 # File and line numbers for `lint --sql-file` (github, SARIF)
 
-**Status (2026-12-28):** [PR #316](https://github.com/pgrls/pgrls/pull/316) is open for [issue #315](https://github.com/pgrls/pgrls/issues/315). CI 7/7 green, no review yet.
+**Status (2026-12-28):** [PR #316](https://github.com/pgrls/pgrls/pull/316) is open for [issue #315](https://github.com/pgrls/pgrls/issues/315). no review yet. [15542e6](https://github.com/ozimakov/pgrls-fork/commit/15542e6) rewords what GitHub does with the lines, which was not checked. Text edits to post: [text-edits.md](text-edits.md).
 
 - [x] Reproduce; no duplicate upstream
 - [x] Shared span lookup, file mapping, both formats, tests, docs, changelog
@@ -11,7 +11,7 @@
 
 ## Issue text
 
-`pgrls lint --sql-file` reads source text, but its `github` and `sarif` reports carry no file or line. Findings land in the run summary instead of on the PR diff. AGENTS.md lists this as a follow-on.
+`pgrls lint --sql-file` reads source text, but its `github` and `sarif` reports carry no file or line. So GitHub cannot tie a finding to a line. AGENTS.md lists this as a follow-on.
 
 Measured on main (a3ab65a):
 
