@@ -1,6 +1,6 @@
 # SEC050: bucket checked in `USING` but not in `WITH CHECK`
 
-**Status (2026-12-28):** [PR #320](https://github.com/pgrls/pgrls/pull/320) is open for [issue #319](https://github.com/pgrls/pgrls/issues/319). The first CI run failed: a new test left the role `anon` behind. Fixed in [8e6f7a5](https://github.com/ozimakov/pgrls-fork/commit/8e6f7a5); no review yet. [7d12398](https://github.com/ozimakov/pgrls-fork/commit/7d12398) removes an over-report: a restrictive policy that bars the `UPDATE`. Text edits to post: [text-edits.md](text-edits.md).
+**Status (2026-12-29):** [PR #320](https://github.com/pgrls/pgrls/pull/320) is open for [issue #319](https://github.com/pgrls/pgrls/issues/319). The first CI run failed: a new test left the role `anon` behind. Fixed in [8e6f7a5](https://github.com/ozimakov/pgrls-fork/commit/8e6f7a5); no review yet. [7d12398](https://github.com/ozimakov/pgrls-fork/commit/7d12398) removes an over-report: a restrictive policy that bars the `UPDATE`. Text edits posted: [text-edits.md](text-edits.md).
 
 - [x] Reproduce on Postgres; no duplicate upstream
 - [x] Rule, tests, docs, changelog

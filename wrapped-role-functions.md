@@ -1,6 +1,6 @@
 # SEC018 and SEC037 miss a function wrapped in a SELECT
 
-**Status (2026-12-28):** fixed on [`fix/wrapped-role-functions`](https://github.com/ozimakov/pgrls-fork/tree/fix/wrapped-role-functions). [PR #325](https://github.com/pgrls/pgrls/pull/325) is open. Text edits to post: [text-edits.md](text-edits.md).
+**Status (2026-12-29):** fixed on [`fix/wrapped-role-functions`](https://github.com/ozimakov/pgrls-fork/tree/fix/wrapped-role-functions). [PR #325](https://github.com/pgrls/pgrls/pull/325) is open. Text edits posted: [text-edits.md](text-edits.md).
 
 - [x] Issue [#324](https://github.com/pgrls/pgrls/issues/324)
 - [x] Fix, tests, docs

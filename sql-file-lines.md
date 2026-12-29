@@ -1,6 +1,6 @@
 # File and line numbers for `lint --sql-file` (github, SARIF)
 
-**Status (2026-12-28):** [PR #316](https://github.com/pgrls/pgrls/pull/316) is open for [issue #315](https://github.com/pgrls/pgrls/issues/315). no review yet. [15542e6](https://github.com/ozimakov/pgrls-fork/commit/15542e6) rewords what GitHub does with the lines, which was not checked. Text edits to post: [text-edits.md](text-edits.md).
+**Status (2026-12-29):** [PR #316](https://github.com/pgrls/pgrls/pull/316) is open for [issue #315](https://github.com/pgrls/pgrls/issues/315). no review yet. [15542e6](https://github.com/ozimakov/pgrls-fork/commit/15542e6) rewords what GitHub does with the lines, which was not checked. Text edits posted: [text-edits.md](text-edits.md).
 
 - [x] Reproduce; no duplicate upstream
 - [x] Shared span lookup, file mapping, both formats, tests, docs, changelog

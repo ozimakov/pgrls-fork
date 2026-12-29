@@ -1,6 +1,6 @@
 # `--probe` and `--emit-repro` for `verify --mode anon-write`
 
-**Status (2026-12-28):** [PR #318](https://github.com/pgrls/pgrls/pull/318) is open for [issue #317](https://github.com/pgrls/pgrls/issues/317). CI 7/7 green, no review yet. Text edits to post: [text-edits.md](text-edits.md).
+**Status (2026-12-29):** [PR #318](https://github.com/pgrls/pgrls/pull/318) is open for [issue #317](https://github.com/pgrls/pgrls/issues/317). CI 7/7 green, no review yet. Text edits posted: [text-edits.md](text-edits.md).
 
 - [x] Reproduce; no duplicate upstream
 - [x] Proof records the path; probe; reproductions; tests; docs; changelog

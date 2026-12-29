@@ -1,6 +1,6 @@
 # Edits to the upstream issue and PR texts
 
-**Status (2026-12-28):** to be posted. Found by checking every claim in the open PRs, their issues and the corpus notes.
+**Status (2026-12-29):** all posted (checked 2026-12-29). Found by checking every claim in the open PRs, their issues and the corpus notes.
 
 ### [Issue #313](https://github.com/pgrls/pgrls/issues/313)
 
